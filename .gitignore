@@ -1,0 +1,21 @@
+# Local Python and Jupyter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+
+# Downloaded datasets and generated model artifacts
+fashion-mnist_train.csv
+fashion-mnist_test.csv
+*.pt
+*.pth
+*.ckpt
